@@ -46,4 +46,8 @@ cd /algun/directorio/de/trabajo  # Elige un directorio donde vas a dejar este c�
 git clone https://github.com/CesarBallardini/pharo-mooc-english-audio-spanish-subtitles
 cd pharo-mooc-english-audio-spanish-subtitles/
 docker build -t video-nginx .
+```
 
+Y si, usar un contenedor Docker para correr un proxy nginx para simplemente 
+mostrar una página Web con links, parece una
+[solución estilo Rube Goldberg](https://es.wikipedia.org/wiki/Rube_Goldberg) :wink:
