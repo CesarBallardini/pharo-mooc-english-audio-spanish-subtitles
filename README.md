@@ -43,7 +43,7 @@ y ya puedes ver los videos en tu navegador.
 
 ```bash
 cd /algun/directorio/de/trabajo  # Elige un directorio donde vas a dejar este código
-git clone ...
+git clone https://github.com/CesarBallardini/pharo-mooc-english-audio-spanish-subtitles
 cd pharo-mooc-english-audio-spanish-subtitles/
 docker build -t video-nginx .
 
